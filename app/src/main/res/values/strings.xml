@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">指南针</string>
+    <string name="no_sensor">未检测到方向传感器，无法使用指南针</string>
+    <string name="direction_n">北</string>
+    <string name="direction_ne">东北</string>
+    <string name="direction_e">东</string>
+    <string name="direction_se">东南</string>
+    <string name="direction_s">南</string>
+    <string name="direction_sw">西南</string>
+    <string name="direction_w">西</string>
+    <string name="direction_nw">西北</string>
+</resources>
